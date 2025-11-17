@@ -1,10 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- jQuery first to avoid $ is not defined -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- jQuery (kept as you had it) -->
   <script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
 
+  <!-- Microsoft Clarity (kept as-is) -->
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -13,18 +16,14 @@
     })(window, document, "clarity", "script", "tdti868h04");
   </script>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- This site is optimized with the Yoast SEO -->
-  <title>Classic</title>
+  <title>Classic Nine</title>
   <meta name="description" content="With Avatar feature, users can create their own animated DP (Display Picture) and WhatsApp will also offer a combination of diverse hairstyles, facial features, and outfits" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="WhatsApp: How to create your animated Avator DP, stickers" />
   <meta property="og:description" content="With Avatar feature, users can create their own animated DP (Display Picture) and WhatsApp will also offer a combination of diverse hairstyles, facial features, and outfits" />
   <meta property="og:url" content="https://www.msn.com/" />
-  <meta property="og:site_name" content="&gt;CamSoda&lt;" />
+  <meta property="og:site_name" content="CamSoda" />
   <meta property="article:modified_time" content="2023-03-17T05:51:53+00:00" />
   <meta property="og:image" content="https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1sc0il.img?w=800&h=435&q=60&m=2&f=jpg" />
   <meta property="og:image:width" content="608" />
@@ -37,20 +36,10 @@
   <meta name="twitter:label1" content="Est. reading time" />
   <meta name="twitter:data1" content="4 minutes" />
 
-  <link rel="shortcut icons" href="https://t.co/6UK5aAbcag">
+  <!-- favicon (kept one) -->
   <link rel="shortcut icon" href="https://i.postimg.cc/LXvHFpZJ/touch-icon-x48.png">
-  <!-- / Yoast SEO plugin. -->
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-  <!-- keep Rocket Loader-typed inline script; now it will run after jQuery (both deferred) -->
-  <script type="208ff2faa160242b839f5d40-text/javascript" defer>
-    $(document).ready(function() {
-        $('img#closed').on('click', function(){
-            $('#bl_banner').hide(90);
-        });
-    });
-  </script>
 
   <style>
     body {
@@ -145,11 +134,12 @@
 
 <body>
 
-  <!-- fixedbox (unchanged content, moved out of <head>) -->
-  <div id='fixedbox' style='width:100%;margin:auto;text-align:center;float:none;overflow:hidden;display:block;position:fixed;bottom:0;z-index:999;-webkit-transform:translateZ(0);'>
+  <!-- fixedbox (moved out of head) -->
+  <div id="fixedbox" style="width:100%;margin:auto;text-align:center;float:none;overflow:hidden;display:block;position:fixed;bottom:0;z-index:999;-webkit-transform:translateZ(0);">
     <div>
-      <button id='close-fixedbox' style='cursor:pointer;border:none;background:none;' onclick="if (!window.__cfRLUnblockHandlers) return false; document.getElementById(&quot;fixedbox&quot;).style.display = &quot;none&quot;;" data-cf-modified-208ff2faa160242b839f5d40-="">
-        <button style='color: black; font-size: 10px;'>Click & Wait 3 Minutes, It will Automatically Downloaded <i class="fa fa-download"></i></button>
+      <!-- nested button fixed: inner element changed to a span -->
+      <button id="close-fixedbox" style="cursor:pointer;border:none;background:none;" onclick="document.getElementById('fixedbox').style.display='none';">
+        <span style='color: black; font-size: 10px;'>Click &amp; Wait 3 Minutes, It will Automatically Downloaded <i class="fa fa-download"></i></span>
       </button>
     </div>
     <div style='text-align:center;display:block;max-width:728px;height:auto;overflow:hidden;margin:auto'>
@@ -163,6 +153,8 @@
 
   <div class="container">
     <div class="grid">
+
+      <!-- All grid items preserved exactly as provided (links and images unchanged) -->
 
       <!-- Image 1 Indian Movie-->
       <div class="grid-item">
@@ -492,7 +484,20 @@
     </div>
   </div>
 
-  <!-- Google tag (gtag.js) -->
+  <!-- small JS: uses plain JS to avoid dependency on jQuery for this tiny handler -->
+  <script type="text/javascript">
+    document.addEventListener('DOMContentLoaded', function() {
+      var closedImg = document.getElementById('closed');
+      if (closedImg) {
+        closedImg.addEventListener('click', function(){
+          var el = document.getElementById('bl_banner');
+          if (el) el.style.display = 'none';
+        });
+      }
+    });
+  </script>
+
+  <!-- Google tag (gtag.js) kept -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JLYEPFF2SB"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -501,12 +506,11 @@
     gtag('config', 'G-JLYEPFF2SB');
   </script>
 
+  <!-- Keep a single Cloudflare Insights beacon (duplicates removed) -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" crossorigin="anonymous"></script>
+
+  <!-- Rocket Loader (kept once) -->
   <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="208ff2faa160242b839f5d40-|49" defer></script>
-  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"90d89402becffd79","version":"2025.1.0","r":1,"token":"3196669f80c147f1bb50e6be0344266a","serverTiming":{"name":{"cfExtPri":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}}}' crossorigin="anonymous"></script>
-  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"c162484c9d564b57bca40df1caa647a0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"c162484c9d564b57bca40df1caa647a0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"c162484c9d564b57bca40df1caa647a0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"2736911702094f79b26b8b390eb5f555","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"2736911702094f79b26b8b390eb5f555","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
 </body>
 </html>
